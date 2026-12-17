@@ -8,7 +8,7 @@
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00B3B3?style=flat-square&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-[![Telegram](https://img.shields.io/badge/Telegram-@shamil3310-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ilshat_Baim)
+[![Telegram](https://img.shields.io/badge/Telegram-@ilshat_Baim-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ilshat_Baim)
 
 </div>
 
@@ -23,21 +23,21 @@
 *2026 · Кейс ООО «КСТ Энерго Инжиниринг»*\
 Разработали командой AR/CV-прототип для осмотра насосов со смартфона с 3D-моделью и распознаванием ржавчины, трещин, следов масла и показателей аналоговых приборов.
 
-[Репозиторий](https://github.com/ShamilZiganshin/Hack-102) · [О хакатоне](https://str.uust.ru/news/9933)
+[Репозиторий](https://github.com/ShamilZiganshin/Hack-102) · [О хакатоне](https://str.uust.ru/news/9933) · [Диплом](Carier_docs/Диплом_хакатон_кибер-102.jpg)
 
 ### Стажировка в Т-банк
 
 *2025 Лето*\
 Три месяца работал в офисе центра разработки как стажер Java-разработчик полный рабочий день. Помогал с различными задачами команде: исправлял баги, добавлял новый функционал в кодовую базу в рамках поставленных задач. В конце стажировки успешно прошел внутреннюю аттестацию, которая подтвердила мой уровень Junior Java-разработчика.
 
-[Выписка из трудовой](...) 
+[Выписка из трудовой](Carier_docs/Выписка_из_трудовой_обезличенное.pdf) 
 
 ### Практика в Газпром Цифровые решения
 
 *2026 Лето*\
 Прошел учебную практику в Газпром Цифровые решения, работал в команде по поставке данных. Научился работе с соответствующими инструментами: GreenPlum и Airflow. 
 
-[Сертификат о прохождении практики](...) 
+[Сертификат о прохождении практики](Carier_docs/Сертификат_Газпром_ЦР.pdf) 
 
 
 ## Связь
